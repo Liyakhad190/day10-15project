@@ -1,0 +1,15 @@
+{
+  "name": "day-12-student-management-mvc-api",
+  "version": "1.0.0",
+  "description": "Day 12: Student Management REST API with MVC architecture, validation, pagination, filtering, searching, and centralized error handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1"
+  }
+}
